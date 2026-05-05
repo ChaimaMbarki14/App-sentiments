@@ -1,0 +1,10 @@
+
+#ajouter pour connecter avec BD
+pymongo
+
+fastapi
+uvicorn
+pydantic
+transformers
+python-jose[cryptography]
+
