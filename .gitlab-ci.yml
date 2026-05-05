@@ -113,7 +113,7 @@ deploy_prod:
     - docker compose up -d backend
     - echo "Démarrage Frontend port 3000..."
     - docker compose up -d frontend
-    - echo "Déployé sur PROD "
+    - echo "Déployé sur PROD"
   only:
     - prod
   when: manual
